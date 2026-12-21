@@ -1,6 +1,5 @@
 # Arquivos Legados (v6.x)
 
-Esta pasta contém o protótipo e versão anterior do **Sistema Gerenciador de Mesas (SGM v6.x)**, desenvolvido como uma página HTML única com scripts JavaScript puros e estilos CSS clássicos (`DM_tool_6v.html`, `js/app.js` e `css/styles.css`).
+Protótipo anterior do Sistema Gerenciador de Mesas (`v6/`), desenvolvido em HTML, CSS e JavaScript puros (`DM_tool_6v.html`, `js/app.js`, `css/styles.css`).
 
-> ℹ️ **Nota**: Estes arquivos foram arquivados para referência histórica e **não fazem parte** da aplicação React em produção (`src/`), que roda a partir de `index.html` e `src/main.tsx`.
-
+Mantido apenas para referência histórica. Não faz parte da aplicação React atual (`index.html` e `src/main.tsx`).
